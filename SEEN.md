@@ -27,3 +27,10 @@
   Sources: lenny@substack.com "Meta's Muse: How we launched the most
   successful consumer product this year | Mona Sarantakos" (2026-11-15);
   https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs
+- Gemini 4 Neon (2026-12-15) — Google DeepMind's latest frontier model, widely
+  called "the model of the year" by builders; notable for its post-training
+  approach to behavior, taste, and judgment; reversed Google's perceived
+  AI-race deficit. Sources: lenny@substack.com "Google is cooking: Inside
+  DeepMind's non-stop push to win the frontier" (2026-12-15, flagship
+  dedicated deep-dive with Melvin Johnson, Gemini post-training lead);
+  https://www.lennysnewsletter.com/p/google-is-cooking
